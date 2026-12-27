@@ -178,7 +178,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/kylevess/proprietary/vendor/media/battery_charging_95.qmg:$(TARGET_COPY_OUT_VENDOR)/media/battery_charging_95.qmg \
     vendor/samsung/kylevess/proprietary/vendor/media/battery_error.qmg:$(TARGET_COPY_OUT_VENDOR)/media/battery_error.qmg \
     vendor/samsung/kylevess/proprietary/vendor/media/chargingwarning.qmg:$(TARGET_COPY_OUT_VENDOR)/media/chargingwarning.qmg \
-    vendor/samsung/kylevess/proprietary/vendor/usr/idc/Vendor_0001_Product_0001_Version_0100.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/Vendor_0001_Product_0001_Version_0100.idc \
     vendor/samsung/kylevess/proprietary/vendor/usr/idc/sec_touchscreen.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/sec_touchscreen.idc \
     vendor/samsung/kylevess/proprietary/vendor/usr/keychars/bcm_keypad_v2.kcm:$(TARGET_COPY_OUT_VENDOR)/usr/keychars/bcm_keypad_v2.kcm \
     vendor/samsung/kylevess/proprietary/usr/lib/alsa-lib/libasound_module_pcm_bcmfilter.so:system/usr/lib/alsa-lib/libasound_module_pcm_bcmfilter.so \
