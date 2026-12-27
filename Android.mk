@@ -17,6 +17,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE),kylevess)
+ifneq ($(filter kylevess kyleve,$(TARGET_DEVICE)),)
 
 endif
